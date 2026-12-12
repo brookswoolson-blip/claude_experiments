@@ -20,6 +20,7 @@ MIN_SPEED = 50       # fastest allowed (ms per step)
 SPEEDUP = 3          # ms faster per food eaten
 
 BG = "#111111"
+SCORE_BG = '#583759'
 GRID = "#1a1a1a"
 SNAKE_HEAD = "#7CFC00"
 SNAKE_BODY = "#32CD32"
@@ -42,7 +43,7 @@ class SnakeGame:
 
         self.score_var = tk.StringVar()
         tk.Label(root, textvariable=self.score_var, font=("Helvetica", 14, "bold"),
-                 bg=BG, fg=TEXT, anchor="w", padx=8).pack(fill="x")
+                 bg=SCORE_BG, fg=TEXT, anchor="w", padx=8).pack(fill="x")
 
         self.canvas = tk.Canvas(root, width=COLS * CELL, height=ROWS * CELL,
                                 bg=BG, highlightthickness=0)
