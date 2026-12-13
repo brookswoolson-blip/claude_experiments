@@ -177,44 +177,44 @@ const MPH_POLY=[[0,0,0,'','Front straight'],[0,330,26,'Turn 1',''],[250,330,60,'
  [275,-590,22,'Turn 5',''],[-70,-600,35,'Turn 6',''],[-85,-430,30,'Turn 7',''],[110,-425,26,'Turn 8',''],[125,-520,26,'Turn 9',''],[205,-525,30,'Turn 10',''],
  [215,-335,32,'Turn 11',''],[90,-300,30,'Turn 12',''],[125,-115,22,'Turn 13',''],[0,-270,20,'Turn 14','Front straight']];
 const TRACKS=[
- {id:'ra',name:'Road America',place:'Elkhart Lake, Wisconsin',info:'4.048 mi · 14 turns · clockwise',seq:RA_SEQ,len:6515,theme:'forest',
+ {id:'ra',boards:'yd',name:'Road America',place:'Elkhart Lake, Wisconsin',info:'4.048 mi · 14 turns · clockwise',seq:RA_SEQ,len:6515,theme:'forest',
   pit:{side:1,a:-520,b:260},stands:[{side:-1,a:-300,b:140}],bestKey:'fiero-ra-best',
   note:"Recreated from the circuit's turn sequence, lengths and 160 ft elevation drop."},
- {id:'laguna',name:'Laguna Seca',place:'Monterey, California',info:'2.238 mi · 11 turns · counterclockwise',pts:LAG_PTS,start:699,theme:'golden',
+ {id:'laguna',boards:'yd',name:'Laguna Seca',place:'Monterey, California',info:'2.238 mi · 11 turns · counterclockwise',pts:LAG_PTS,start:699,theme:'golden',
   pit:{side:-1,a:-330,b:110},stands:[{side:1,a:-260,b:60}],
   names:[[730,778,'Turn 1'],[810,880,'Turn 2 · Andretti Hairpin'],[900,940,'Turn 3'],[975,1014,'Turn 4'],[110,165,'Turn 5'],[225,270,'Turn 6'],
    [270,360,'Rahal Straight'],[360,395,'Turn 7'],[395,422,'Turn 8 · The Corkscrew'],[422,445,'Turn 8A · The Corkscrew'],[445,495,'Turn 9 · Rainey Curve'],
    [530,570,'Turn 10'],[580,620,'Turn 11'],[620,730,'Front straight']],
   note:'Centreline from OpenStreetMap; elevation from logged GPS laps, scaled to the official 180 ft.'},
- {id:'dsm',name:'Des Moines Grand Prix',place:'Downtown Des Moines, Iowa',info:'1.8 mi · 12 turns · 1989–92 street circuit',poly:DSM_POLY,street:true,theme:'city',ground:dsmGround,
+ {id:'dsm',boards:'yd',name:'Des Moines Grand Prix',place:'Downtown Des Moines, Iowa',info:'1.8 mi · 12 turns · 1989–92 street circuit',poly:DSM_POLY,street:true,theme:'city',ground:dsmGround,
   note:'Route reconstructed on the real street grid from what is documented (Grand Avenue, 4th Street, around Veterans Auditorium); towers placed from their addresses and heights.'},
- {id:'i29',name:'I-29 Speedway',place:'Pacific Junction, Iowa',info:'2.23 mi · 15 turns · flat',poly:I29_POLY,scale:1.115,theme:'farm',ground:()=>0,
+ {id:'i29',boards:'yd',name:'I-29 Speedway',place:'Pacific Junction, Iowa',info:'2.23 mi · 15 turns · flat',poly:I29_POLY,scale:1.115,theme:'farm',ground:()=>0,
   pit:{side:1,a:-300,b:150},stands:[{side:-1,a:-160,b:60}],
   note:'Approximate layout built from published facts (length, 15 turns, flat, long front straight); not survey-exact.'},
  {id:'iowa',name:'Iowa Speedway',place:'Newton, Iowa',info:'0.875 mi D-oval · banked 10–14°',seq:IOWA_SEQ,len:1408,half:9,oval:true,theme:'farm',
   pit:{side:-1,a:-250,b:190},stands:[{side:1,a:-240,b:240,slope:.95},{side:1,from:.33,to:.55,slope:.45}],
   note:'D-shaped oval built to the official 7/8 mile, with 10° frontstretch, 13° turns and 4° backstretch banking.'},
- {id:'sp',name:'Surfers Paradise',place:'Gold Coast, Australia',info:'2.79 mi · 20 turns · 1992 IndyCar street circuit',poly:SP_POLY,street:true,theme:'beach',ground:()=>1.5,
+ {id:'sp',boards:'m',name:'Surfers Paradise',place:'Gold Coast, Australia',info:'2.79 mi · 20 turns · 1992 IndyCar street circuit',poly:SP_POLY,street:true,theme:'beach',ground:()=>1.5,
   note:'Layout reconstructed to the 1991–92 length and turn count between Surfers Paradise Boulevard and the beachfront; skyline is representative, not building-by-building.'},
- {id:'spa',name:'Spa-Francorchamps',place:'Stavelot, Belgium',info:'4.352 mi · 19 turns · 102 m elevation change',pts:PTS_SPA,start:START_SPA,names:NAMES_SPA,half:7,theme:'ardennes',
+ {id:'spa',boards:'m',name:'Spa-Francorchamps',place:'Stavelot, Belgium',info:'4.352 mi · 19 turns · 102 m elevation change',pts:PTS_SPA,start:START_SPA,names:NAMES_SPA,half:7,theme:'ardennes',
   pit:{side:1,a:-230,b:200},stands:[{side:-1,a:-200,b:150}],
   note:'Centreline from the TUMFTM racetrack database; elevation shaped to the published 102 m drop from Les Combes to Paul Frère.'},
- {id:'brands',name:'Brands Hatch',place:'West Kingsdown, Kent',info:'2.433 mi · 9 turns · GP circuit',pts:PTS_BRANDS,start:START_BRANDS,names:NAMES_BRANDS,half:5.5,theme:'kent',
+ {id:'brands',boards:'m',name:'Brands Hatch',place:'West Kingsdown, Kent',info:'2.433 mi · 9 turns · GP circuit',pts:PTS_BRANDS,start:START_BRANDS,names:NAMES_BRANDS,half:5.5,theme:'kent',
   pit:{side:1,a:-220,b:170},stands:[{side:-1,a:-200,b:120}],
   note:'Centreline from the TUMFTM racetrack database; elevation follows the published profile, including the 11 m plunge through Paddock Hill Bend.'},
- {id:'watkins',name:'Watkins Glen',place:'Watkins Glen, New York',info:'3.4 mi · 11 turns · long course with the Boot',pts:PTS_WATKINS,start:START_WATKINS,names:NAMES_WATKINS,half:6,theme:'finger',
+ {id:'watkins',boards:'yd',name:'Watkins Glen',place:'Watkins Glen, New York',info:'3.4 mi · 11 turns · long course with the Boot',pts:PTS_WATKINS,start:START_WATKINS,names:NAMES_WATKINS,half:6,theme:'finger',
   pit:{side:1,a:-280,b:250},stands:[{side:-1,a:-220,b:200}],
   note:'Grand Prix course with the Boot and Inner Loop. Centreline from the f1-circuits GeoJSON; Inner Loop placement and elevation are approximate.'},
- {id:'monza',name:'Monza',place:'Monza, Italy',info:'3.600 mi · 11 turns · Temple of Speed',pts:PTS_MONZA,start:START_MONZA,names:NAMES_MONZA,half:6.5,theme:'park',
+ {id:'monza',boards:'m',name:'Monza',place:'Monza, Italy',info:'3.600 mi · 11 turns · Temple of Speed',pts:PTS_MONZA,start:START_MONZA,names:NAMES_MONZA,half:6.5,theme:'park',
   pit:{side:1,a:-400,b:300},stands:[{side:-1,a:-350,b:250}],
   note:'Centreline from the TUMFTM racetrack database; laid out in the wooded royal park, nearly flat.'},
- {id:'silverstone',name:'Silverstone',place:'Northamptonshire, England',info:'3.66 mi · 18 turns · Arena GP circuit',pts:PTS_SILVERSTONE,start:START_SILVERSTONE,names:NAMES_SILVERSTONE,half:7,theme:'airfield',
+ {id:'silverstone',boards:'m',name:'Silverstone',place:'Northamptonshire, England',info:'3.66 mi · 18 turns · Arena GP circuit',pts:PTS_SILVERSTONE,start:START_SILVERSTONE,names:NAMES_SILVERSTONE,half:7,theme:'airfield',
   pit:{side:1,a:-250,b:150},stands:[{side:-1,a:-230,b:140}],
   note:'Centreline from the TUMFTM racetrack database; the open, flat former airfield.'},
- {id:'interlagos',name:'Interlagos',place:'São Paulo, Brazil',info:'2.677 mi · 15 turns · counterclockwise',pts:PTS_INTERLAGOS,start:START_INTERLAGOS,names:NAMES_INTERLAGOS,half:7,theme:'sao',
+ {id:'interlagos',boards:'m',name:'Interlagos',place:'São Paulo, Brazil',info:'2.677 mi · 15 turns · counterclockwise',pts:PTS_INTERLAGOS,start:START_INTERLAGOS,names:NAMES_INTERLAGOS,half:7,theme:'sao',
   pit:{side:-1,a:-450,b:220},stands:[{side:1,a:-420,b:200}],
   note:'Centreline from the TUMFTM racetrack database; elevation shaped to the 43 m drop from Turn 1 to Descida do Lago. Surrounding city is representative.'},
- {id:'mph',name:'Motorsport Park Hastings',place:'Hastings, Nebraska',info:'2.15 mi · 13 turns · clockwise · flat',poly:MPH_POLY,scale:1.124,half:6.1,theme:'farm',ground:(x,y)=>Math.sin(x*.004)*1.2+Math.cos(y*.003)*1.3,
+ {id:'mph',boards:'yd',name:'Motorsport Park Hastings',place:'Hastings, Nebraska',info:'2.15 mi · 13 turns · clockwise · flat',poly:MPH_POLY,scale:1.124,half:6.1,theme:'farm',ground:(x,y)=>Math.sin(x*.004)*1.2+Math.cos(y*.003)*1.3,
   pit:{side:-1,a:-230,b:200},stands:[{side:1,a:-60,b:220}],
   note:'Approximate layout built from published facts (2.15 mi, 40 ft wide, clockwise, 90° Turn 1, fast back straight with the Turn 3/3A kinks, Turn 14 hairpin); not survey-exact.'}];
 
@@ -1123,10 +1123,16 @@ function drawCars(F,hor,fx,fy,rx,ry){
       for(let t=.06;t<.96;t+=.045){const x=cam.x+dx*t,y=cam.y+dy*t;if(hAt(x,y)>cam.z+(top-cam.z)*t+.15){hid=true;break}}
       if(hid)continue}
     list.push([dx*dx+dy*dy,c,dep])}
+  for(const b of BOARDS){const dx=b.x-cam.x,dy=b.y-cam.y,dep=dx*fx+dy*fy;if(dep<1.5||dep>260)continue;
+    const sx=W/2+(dx*rx+dy*ry)/dep*F;if(sx<-60||sx>W+60)continue;
+    const top=b.z+2.6;let hid=false;for(let t=.08;t<.96;t+=.06){const x=cam.x+dx*t,y=cam.y+dy*t;if(hAt(x,y)>cam.z+(top-cam.z)*t+.1){hid=true;break}}
+    if(!hid)list.push([dx*dx+dy*dy,b,dep,sx])}
   list.sort((a,b)=>b[0]-a[0]);
   ctx.lineWidth=.8;ctx.lineJoin='round';sprBudget=3;
-  for(const[d2,c,dep]of list){
-    const ppm=F/Math.max(dep,1);                          // on-screen pixels per metre: detail follows how big the car really looks
+  for(const[d2,c,dep,bsx]of list){
+    const ppm=F/Math.max(dep,1);
+    if(c.lab){const k=F/dep,bw=1.9*k,bh=1.15*k,by=hor+(cam.z-c.z-2.6)/dep*F,gy=hor+(cam.z-c.z)/dep*F,pw=Math.max(1,.12*k);
+      ctx.fillStyle='#2b2e31';ctx.fillRect(bsx-pw/2,by,pw,gy-by);if(bw>=3)ctx.drawImage(boardSprite(c.lab),bsx-bw/2,by,bw,bh);else{ctx.fillStyle='#eee';ctx.fillRect(bsx-bw/2,by,bw,bh)}continue}                          // on-screen pixels per metre: detail follows how big the car really looks
     if(c!==car&&ppm<56&&dep>4){
       const dx=c.x-cam.x,dy=c.y-cam.y,rel=Math.atan2(dx,-dy)-c.h,yb=((Math.round(rel/(2*Math.PI)*YAWB)%YAWB)+YAWB)%YAWB;
       const eb=Math.atan2(cam.z-c.z,Math.sqrt(d2))>.1?1:0,key=c.id+'|'+yb+'|'+eb;
@@ -1171,6 +1177,26 @@ function drawOne(c,MS,F,hor,fx,fy,rx,ry,ctx=CTX,cam=CAM,Wd=W){
   if(open){ctx.fill();ctx.stroke()}
 }
 
+
+// braking marker boards: 150 / 100 / 50 (metres in Europe and elsewhere, yards at US tracks) before every corner that needs real braking
+let BOARDS=[];const BLAB=new Map();
+function boardSprite(t){let c=BLAB.get(t);if(c)return c;c=document.createElement('canvas');c.width=96;c.height=58;const g=c.getContext('2d');
+  g.fillStyle='#111';g.fillRect(0,0,96,58);g.fillStyle='#f4f4f0';g.fillRect(4,4,88,50);g.fillStyle='#111';g.font='700 38px "Chakra Petch",system-ui,sans-serif';
+  g.textAlign='center';g.textBaseline='middle';g.fillText(t,48,31);BLAB.set(t,c);return c}
+function buildBoards(T){
+  BOARDS=[];if(!T.boards)return;
+  const unit=T.boards==='yd'?.9144:1,ds=TLEN/N,thr=55,Vc=new Float32Array(N);
+  for(let i=0;i<N;i++){let t=0;for(let j=-8;j<=8;j++)t+=TC[(i+j+N)%N];const c=Math.abs(t/17);Vc[i]=c<1e-4?120:(.12+Math.sqrt(.0144+4*c*31))/(2*c)}
+  for(let e=0;e<N;e++){
+    if(!(Vc[e]<thr&&Vc[(e-1+N)%N]>=thr))continue;
+    let run=0;while(run<12&&Vc[(e+run)%N]<thr)run++;if(run<4)continue;           // ignore one-sample blips
+    let clear=0;const need=Math.round(165*unit/ds);while(clear<need&&Vc[(e-clear-1+N)%N]>=thr)clear++;
+    let t=0;for(let j=0;j<30;j++)t+=TC[(e+j)%N];const out=t>0?-1:1;            // outside of the coming corner
+    for(const d of[50,100,150]){const back=Math.round(d*unit/ds);if(back+8>clear)break;
+      const i=(e-back+N)%N;let side=out;if(PITS[i]&&PITS[i]===side)side=-side;
+      const off=(TRK.street?HALF+2.4:HALF+3.4)*side,x=TX[i]+Math.cos(TA[i])*off,y=TY[i]+Math.sin(TA[i])*off;
+      BOARDS.push({x,y,z:hAt(x,y),lab:String(d)})}}
+}
 /* ---------- Minimap & HUD ---------- */
 const mm=$('map'),mctx=mm.getContext('2d');let mmBg,mmT;
 function buildMinimap(){let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;for(let i=0;i<N;i++){x0=Math.min(x0,TX[i]);x1=Math.max(x1,TX[i]);y0=Math.min(y0,TY[i]);y1=Math.max(y1,TY[i])}
@@ -1245,7 +1271,7 @@ function renderTrackList(){
 async function loadTrack(id){
   const go=$('go'),T=TRACKS.find(t=>t.id===id);building=true;go.disabled=true;
   running=false;paused=false;racing=false;countdown=0;TRK=T;
-  buildTrack(T);await buildWorld(T,s=>go.textContent=s);buildMinimap();buildAI();
+  buildTrack(T);await buildWorld(T,s=>go.textContent=s);buildMinimap();buildAI();buildBoards(T);
   if(!cars.length)buildCars(s=>go.textContent=s);else gridUp();
   best=loadBest(T);loadedId=id;standT=0;
   $('tlname').textContent=T.name;$('tlinfo').textContent=T.place+' · '+T.info;$('tnote').textContent=T.note;$('ctitle').textContent='Voxel Grand Prix';
